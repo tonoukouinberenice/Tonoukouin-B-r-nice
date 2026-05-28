@@ -1,0 +1,55 @@
+header{
+    display: flex;
+    background-color: #0b0c0d;
+    color: aliceblue;
+    padding: 30px;
+    margin: 30px;
+    border-radius: 30px;
+}
+
+#questions h2{
+    font-size: 25px;
+    color: #02142c;
+}
+
+.logo{
+    width: 12%;
+    height: 30%;
+}
+.menu ul li{
+    text-decoration: none;
+}
+
+#gallery h2{
+    font-size: 30px;
+}
+
+#gallery{
+    margin-top: 30px;
+
+}
+
+#questions{
+    margin-top: 50px;
+}
+
+table{
+    width: 100%;
+    padding: 20px;
+    border-radius: 30px;    
+}
+
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gallery img{
+    width: 30%;
+    border-radius: 20px;
+}
+
+body{
+    background-color: rgb(157, 157, 157);
+}
